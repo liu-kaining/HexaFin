@@ -1,8 +1,8 @@
 [
   {
     "ticker": "TSLA",
-    "date": "2026-11-26",
-    "seed_hex": "4efeac0b0d921087",
+    "date": "2026-11-27",
+    "seed_hex": "104262f8c0ee4345",
     "fmp_data": {
       "close": 0.0,
       "volume": 0,
@@ -11,20 +11,20 @@
     },
     "divination": {
       "lines": [
-        8,
+        7,
         9,
         7,
         9,
         8,
-        6
+        7
       ],
-      "binary": "011100",
+      "binary": "111101",
       "logs": [
         {
           "yao": 1,
           "change": 1,
-          "left": 34,
-          "right": 14,
+          "left": 38,
+          "right": 10,
           "left_rem": 2,
           "right_rem": 2,
           "removed": 5,
@@ -33,8 +33,8 @@
         {
           "yao": 1,
           "change": 2,
-          "left": 31,
-          "right": 12,
+          "left": 23,
+          "right": 20,
           "left_rem": 3,
           "right_rem": 4,
           "removed": 8,
@@ -43,28 +43,28 @@
         {
           "yao": 1,
           "change": 3,
-          "left": 25,
-          "right": 10,
-          "left_rem": 1,
-          "right_rem": 2,
-          "removed": 4,
-          "remaining": 32
+          "left": 24,
+          "right": 11,
+          "left_rem": 4,
+          "right_rem": 3,
+          "removed": 8,
+          "remaining": 28
         },
         {
           "yao": 2,
           "change": 1,
-          "left": 31,
-          "right": 17,
-          "left_rem": 3,
-          "right_rem": 1,
+          "left": 42,
+          "right": 6,
+          "left_rem": 2,
+          "right_rem": 2,
           "removed": 5,
           "remaining": 44
         },
         {
           "yao": 2,
           "change": 2,
-          "left": 17,
-          "right": 26,
+          "left": 21,
+          "right": 22,
           "left_rem": 1,
           "right_rem": 2,
           "removed": 4,
@@ -73,31 +73,31 @@
         {
           "yao": 2,
           "change": 3,
-          "left": 25,
-          "right": 14,
-          "left_rem": 1,
-          "right_rem": 2,
+          "left": 22,
+          "right": 17,
+          "left_rem": 2,
+          "right_rem": 1,
           "removed": 4,
           "remaining": 36
         },
         {
           "yao": 3,
           "change": 1,
-          "left": 44,
-          "right": 4,
-          "left_rem": 4,
-          "right_rem": 4,
-          "removed": 9,
-          "remaining": 40
+          "left": 5,
+          "right": 43,
+          "left_rem": 1,
+          "right_rem": 3,
+          "removed": 5,
+          "remaining": 44
         },
         {
           "yao": 3,
           "change": 2,
-          "left": 1,
-          "right": 38,
-          "left_rem": 1,
-          "right_rem": 2,
-          "removed": 4,
+          "left": 7,
+          "right": 36,
+          "left_rem": 3,
+          "right_rem": 4,
+          "removed": 8,
           "remaining": 36
         },
         {
@@ -113,10 +113,10 @@
         {
           "yao": 4,
           "change": 1,
-          "left": 13,
-          "right": 35,
-          "left_rem": 1,
-          "right_rem": 3,
+          "left": 2,
+          "right": 46,
+          "left_rem": 2,
+          "right_rem": 2,
           "removed": 5,
           "remaining": 44
         },
@@ -133,8 +133,8 @@
         {
           "yao": 4,
           "change": 3,
-          "left": 22,
-          "right": 17,
+          "left": 10,
+          "right": 29,
           "left_rem": 2,
           "right_rem": 1,
           "removed": 4,
@@ -143,173 +143,35 @@
         {
           "yao": 5,
           "change": 1,
-          "left": 3,
-          "right": 45,
-          "left_rem": 3,
-          "right_rem": 1,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 5,
-          "change": 2,
           "left": 34,
-          "right": 9,
+          "right": 14,
           "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 40
+          "right_rem": 2,
+          "removed": 5,
+          "remaining": 44
         },
         {
           "yao": 5,
-          "change": 3,
-          "left": 31,
-          "right": 8,
-          "left_rem": 3,
-          "right_rem": 4,
-          "removed": 8,
-          "remaining": 32
-        },
-        {
-          "yao": 6,
-          "change": 1,
-          "left": 32,
-          "right": 16,
-          "left_rem": 4,
-          "right_rem": 4,
-          "removed": 9,
-          "remaining": 40
-        },
-        {
-          "yao": 6,
           "change": 2,
-          "left": 11,
-          "right": 28,
-          "left_rem": 3,
-          "right_rem": 4,
-          "removed": 8,
-          "remaining": 32
-        },
-        {
-          "yao": 6,
-          "change": 3,
-          "left": 3,
-          "right": 28,
-          "left_rem": 3,
-          "right_rem": 4,
-          "removed": 8,
-          "remaining": 24
-        }
-      ]
-    },
-    "hexagram": {
-      "original": {
-        "name": "雷风恒",
-        "symbol": "䷟",
-        "meaning": "亨，无咎，利贞，利有攸往。"
-      },
-      "moving_lines": [
-        2,
-        4,
-        6
-      ],
-      "changed": {
-        "name": "艮为山",
-        "symbol": "䷳",
-        "meaning": "艮其背，不获其身，行其庭，不见其人，无咎。"
-      }
-    },
-    "oracle": {
-      "decryption": "天机显示「雷风恒」之象，亨，无咎，利贞，利有攸往。……卦气流转，数据共振于链上。",
-      "market_mapping": "TSLA 当前卦象映射盘面，阴阳交替间暗藏玄机。技术面需结合量能验证趋势方向。",
-      "action": "Hold",
-      "support_level": "N/A",
-      "resistance_level": "N/A"
-    }
-  },
-  {
-    "ticker": "QQQ",
-    "date": "2026-11-26",
-    "seed_hex": "5ac0314cdb5eaa7f",
-    "fmp_data": {
-      "close": 0.0,
-      "volume": 0,
-      "rsi": 50.0,
-      "macd": "N/A"
-    },
-    "divination": {
-      "lines": [
-        8,
-        8,
-        8,
-        9,
-        7,
-        8
-      ],
-      "binary": "000110",
-      "logs": [
-        {
-          "yao": 1,
-          "change": 1,
-          "left": 19,
-          "right": 29,
-          "left_rem": 3,
-          "right_rem": 1,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 1,
-          "change": 2,
-          "left": 43,
-          "right": 0,
-          "left_rem": 3,
-          "right_rem": 4,
-          "removed": 8,
-          "remaining": 36
-        },
-        {
-          "yao": 1,
-          "change": 3,
-          "left": 6,
-          "right": 29,
-          "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 32
-        },
-        {
-          "yao": 2,
-          "change": 1,
-          "left": 31,
-          "right": 17,
-          "left_rem": 3,
-          "right_rem": 1,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 2,
-          "change": 2,
-          "left": 17,
-          "right": 26,
+          "left": 41,
+          "right": 2,
           "left_rem": 1,
           "right_rem": 2,
           "removed": 4,
           "remaining": 40
         },
         {
-          "yao": 2,
+          "yao": 5,
           "change": 3,
-          "left": 7,
-          "right": 32,
-          "left_rem": 3,
-          "right_rem": 4,
+          "left": 16,
+          "right": 23,
+          "left_rem": 4,
+          "right_rem": 3,
           "removed": 8,
           "remaining": 32
         },
         {
-          "yao": 3,
+          "yao": 6,
           "change": 1,
           "left": 35,
           "right": 13,
@@ -319,77 +181,17 @@
           "remaining": 44
         },
         {
-          "yao": 3,
+          "yao": 6,
           "change": 2,
-          "left": 27,
-          "right": 16,
+          "left": 15,
+          "right": 28,
           "left_rem": 3,
           "right_rem": 4,
           "removed": 8,
           "remaining": 36
         },
         {
-          "yao": 3,
-          "change": 3,
-          "left": 2,
-          "right": 33,
-          "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 32
-        },
-        {
-          "yao": 4,
-          "change": 1,
-          "left": 17,
-          "right": 31,
-          "left_rem": 1,
-          "right_rem": 3,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 4,
-          "change": 2,
-          "left": 37,
-          "right": 6,
-          "left_rem": 1,
-          "right_rem": 2,
-          "removed": 4,
-          "remaining": 40
-        },
-        {
-          "yao": 4,
-          "change": 3,
-          "left": 29,
-          "right": 10,
-          "left_rem": 1,
-          "right_rem": 2,
-          "removed": 4,
-          "remaining": 36
-        },
-        {
-          "yao": 5,
-          "change": 1,
-          "left": 45,
-          "right": 3,
-          "left_rem": 1,
-          "right_rem": 3,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 5,
-          "change": 2,
-          "left": 8,
-          "right": 35,
-          "left_rem": 4,
-          "right_rem": 3,
-          "removed": 8,
-          "remaining": 36
-        },
-        {
-          "yao": 5,
+          "yao": 6,
           "change": 3,
           "left": 27,
           "right": 8,
@@ -397,66 +199,37 @@
           "right_rem": 4,
           "removed": 8,
           "remaining": 28
-        },
-        {
-          "yao": 6,
-          "change": 1,
-          "left": 7,
-          "right": 41,
-          "left_rem": 3,
-          "right_rem": 1,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 6,
-          "change": 2,
-          "left": 29,
-          "right": 14,
-          "left_rem": 1,
-          "right_rem": 2,
-          "removed": 4,
-          "remaining": 40
-        },
-        {
-          "yao": 6,
-          "change": 3,
-          "left": 32,
-          "right": 7,
-          "left_rem": 4,
-          "right_rem": 3,
-          "removed": 8,
-          "remaining": 32
         }
       ]
     },
     "hexagram": {
       "original": {
-        "name": "泽地萃",
-        "symbol": "䷬",
-        "meaning": "亨。王假有庙，利见大人，亨，利贞。"
+        "name": "火天大有",
+        "symbol": "䷍",
+        "meaning": "元亨。"
       },
       "moving_lines": [
+        2,
         4
       ],
       "changed": {
-        "name": "水地比",
-        "symbol": "䷇",
-        "meaning": "吉。原筮元永贞，无咎。"
+        "name": "山火贲",
+        "symbol": "䷕",
+        "meaning": "亨，小利有攸往。"
       }
     },
     "oracle": {
-      "decryption": "天机显示「泽地萃」之象，亨。王假有庙，利见大人，亨，利贞。……卦气流转，数据共振于链上。",
-      "market_mapping": "QQQ 当前卦象映射盘面，阴阳交替间暗藏玄机。技术面需结合量能验证趋势方向。",
-      "action": "Buy",
+      "decryption": "天机显示「火天大有」之象，元亨。……卦气流转，数据共振于链上。",
+      "market_mapping": "TSLA 当前卦象映射盘面，阴阳交替间暗藏玄机。技术面需结合量能验证趋势方向。",
+      "action": "Hold",
       "support_level": "N/A",
       "resistance_level": "N/A"
     }
   },
   {
-    "ticker": "NVDA",
-    "date": "2026-11-26",
-    "seed_hex": "6588c4d9c8b59e15",
+    "ticker": "QQQ",
+    "date": "2026-11-27",
+    "seed_hex": "606435eed2cc6833",
     "fmp_data": {
       "close": 0.0,
       "volume": 0,
@@ -465,30 +238,30 @@
     },
     "divination": {
       "lines": [
-        9,
-        9,
         8,
-        7,
         8,
-        9
+        8,
+        9,
+        6,
+        8
       ],
-      "binary": "110101",
+      "binary": "000100",
       "logs": [
         {
           "yao": 1,
           "change": 1,
-          "left": 43,
-          "right": 5,
-          "left_rem": 3,
-          "right_rem": 1,
+          "left": 1,
+          "right": 47,
+          "left_rem": 1,
+          "right_rem": 3,
           "removed": 5,
           "remaining": 44
         },
         {
           "yao": 1,
           "change": 2,
-          "left": 10,
-          "right": 33,
+          "left": 6,
+          "right": 37,
           "left_rem": 2,
           "right_rem": 1,
           "removed": 4,
@@ -497,12 +270,12 @@
         {
           "yao": 1,
           "change": 3,
-          "left": 22,
-          "right": 17,
-          "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 36
+          "left": 15,
+          "right": 24,
+          "left_rem": 3,
+          "right_rem": 4,
+          "removed": 8,
+          "remaining": 32
         },
         {
           "yao": 2,
@@ -517,8 +290,8 @@
         {
           "yao": 2,
           "change": 2,
-          "left": 26,
-          "right": 17,
+          "left": 34,
+          "right": 9,
           "left_rem": 2,
           "right_rem": 1,
           "removed": 4,
@@ -527,18 +300,18 @@
         {
           "yao": 2,
           "change": 3,
-          "left": 10,
-          "right": 29,
-          "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 36
+          "left": 15,
+          "right": 24,
+          "left_rem": 3,
+          "right_rem": 4,
+          "removed": 8,
+          "remaining": 32
         },
         {
           "yao": 3,
           "change": 1,
-          "left": 29,
-          "right": 19,
+          "left": 13,
+          "right": 35,
           "left_rem": 1,
           "right_rem": 3,
           "removed": 5,
@@ -547,15 +320,182 @@
         {
           "yao": 3,
           "change": 2,
+          "left": 38,
+          "right": 5,
+          "left_rem": 2,
+          "right_rem": 1,
+          "removed": 4,
+          "remaining": 40
+        },
+        {
+          "yao": 3,
+          "change": 3,
+          "left": 19,
+          "right": 20,
+          "left_rem": 3,
+          "right_rem": 4,
+          "removed": 8,
+          "remaining": 32
+        },
+        {
+          "yao": 4,
+          "change": 1,
+          "left": 47,
+          "right": 1,
+          "left_rem": 3,
+          "right_rem": 1,
+          "removed": 5,
+          "remaining": 44
+        },
+        {
+          "yao": 4,
+          "change": 2,
+          "left": 25,
+          "right": 18,
+          "left_rem": 1,
+          "right_rem": 2,
+          "removed": 4,
+          "remaining": 40
+        },
+        {
+          "yao": 4,
+          "change": 3,
+          "left": 37,
+          "right": 2,
+          "left_rem": 1,
+          "right_rem": 2,
+          "removed": 4,
+          "remaining": 36
+        },
+        {
+          "yao": 5,
+          "change": 1,
+          "left": 44,
+          "right": 4,
+          "left_rem": 4,
+          "right_rem": 4,
+          "removed": 9,
+          "remaining": 40
+        },
+        {
+          "yao": 5,
+          "change": 2,
           "left": 31,
-          "right": 12,
+          "right": 8,
+          "left_rem": 3,
+          "right_rem": 4,
+          "removed": 8,
+          "remaining": 32
+        },
+        {
+          "yao": 5,
+          "change": 3,
+          "left": 23,
+          "right": 8,
+          "left_rem": 3,
+          "right_rem": 4,
+          "removed": 8,
+          "remaining": 24
+        },
+        {
+          "yao": 6,
+          "change": 1,
+          "left": 17,
+          "right": 31,
+          "left_rem": 1,
+          "right_rem": 3,
+          "removed": 5,
+          "remaining": 44
+        },
+        {
+          "yao": 6,
+          "change": 2,
+          "left": 3,
+          "right": 40,
           "left_rem": 3,
           "right_rem": 4,
           "removed": 8,
           "remaining": 36
         },
         {
-          "yao": 3,
+          "yao": 6,
+          "change": 3,
+          "left": 14,
+          "right": 21,
+          "left_rem": 2,
+          "right_rem": 1,
+          "removed": 4,
+          "remaining": 32
+        }
+      ]
+    },
+    "hexagram": {
+      "original": {
+        "name": "雷地豫",
+        "symbol": "䷏",
+        "meaning": "利建侯行师。"
+      },
+      "moving_lines": [
+        4,
+        5
+      ],
+      "changed": {
+        "name": "水地比",
+        "symbol": "䷇",
+        "meaning": "吉。原筮元永贞，无咎。"
+      }
+    },
+    "oracle": {
+      "decryption": "天机显示「雷地豫」之象，利建侯行师。……卦气流转，数据共振于链上。",
+      "market_mapping": "QQQ 当前卦象映射盘面，阴阳交替间暗藏玄机。技术面需结合量能验证趋势方向。",
+      "action": "Hold",
+      "support_level": "N/A",
+      "resistance_level": "N/A"
+    }
+  },
+  {
+    "ticker": "NVDA",
+    "date": "2026-11-27",
+    "seed_hex": "6d895b0129615f28",
+    "fmp_data": {
+      "close": 0.0,
+      "volume": 0,
+      "rsi": 50.0,
+      "macd": "N/A"
+    },
+    "divination": {
+      "lines": [
+        8,
+        7,
+        6,
+        8,
+        7,
+        8
+      ],
+      "binary": "010010",
+      "logs": [
+        {
+          "yao": 1,
+          "change": 1,
+          "left": 4,
+          "right": 44,
+          "left_rem": 4,
+          "right_rem": 4,
+          "removed": 9,
+          "remaining": 40
+        },
+        {
+          "yao": 1,
+          "change": 2,
+          "left": 5,
+          "right": 34,
+          "left_rem": 1,
+          "right_rem": 2,
+          "removed": 4,
+          "remaining": 36
+        },
+        {
+          "yao": 1,
           "change": 3,
           "left": 33,
           "right": 2,
@@ -565,17 +505,47 @@
           "remaining": 32
         },
         {
-          "yao": 4,
+          "yao": 2,
           "change": 1,
-          "left": 36,
-          "right": 12,
+          "left": 12,
+          "right": 36,
           "left_rem": 4,
           "right_rem": 4,
           "removed": 9,
           "remaining": 40
         },
         {
-          "yao": 4,
+          "yao": 2,
+          "change": 2,
+          "left": 4,
+          "right": 35,
+          "left_rem": 4,
+          "right_rem": 3,
+          "removed": 8,
+          "remaining": 32
+        },
+        {
+          "yao": 2,
+          "change": 3,
+          "left": 26,
+          "right": 5,
+          "left_rem": 2,
+          "right_rem": 1,
+          "removed": 4,
+          "remaining": 28
+        },
+        {
+          "yao": 3,
+          "change": 1,
+          "left": 16,
+          "right": 32,
+          "left_rem": 4,
+          "right_rem": 4,
+          "removed": 9,
+          "remaining": 40
+        },
+        {
+          "yao": 3,
           "change": 2,
           "left": 11,
           "right": 28,
@@ -585,27 +555,87 @@
           "remaining": 32
         },
         {
+          "yao": 3,
+          "change": 3,
+          "left": 24,
+          "right": 7,
+          "left_rem": 4,
+          "right_rem": 3,
+          "removed": 8,
+          "remaining": 24
+        },
+        {
+          "yao": 4,
+          "change": 1,
+          "left": 11,
+          "right": 37,
+          "left_rem": 3,
+          "right_rem": 1,
+          "removed": 5,
+          "remaining": 44
+        },
+        {
+          "yao": 4,
+          "change": 2,
+          "left": 4,
+          "right": 39,
+          "left_rem": 4,
+          "right_rem": 3,
+          "removed": 8,
+          "remaining": 36
+        },
+        {
           "yao": 4,
           "change": 3,
-          "left": 17,
-          "right": 14,
-          "left_rem": 1,
-          "right_rem": 2,
+          "left": 30,
+          "right": 5,
+          "left_rem": 2,
+          "right_rem": 1,
           "removed": 4,
-          "remaining": 28
+          "remaining": 32
         },
         {
           "yao": 5,
           "change": 1,
-          "left": 40,
-          "right": 8,
+          "left": 17,
+          "right": 31,
+          "left_rem": 1,
+          "right_rem": 3,
+          "removed": 5,
+          "remaining": 44
+        },
+        {
+          "yao": 5,
+          "change": 2,
+          "left": 4,
+          "right": 39,
+          "left_rem": 4,
+          "right_rem": 3,
+          "removed": 8,
+          "remaining": 36
+        },
+        {
+          "yao": 5,
+          "change": 3,
+          "left": 20,
+          "right": 15,
+          "left_rem": 4,
+          "right_rem": 3,
+          "removed": 8,
+          "remaining": 28
+        },
+        {
+          "yao": 6,
+          "change": 1,
+          "left": 48,
+          "right": 0,
           "left_rem": 4,
           "right_rem": 4,
           "removed": 9,
           "remaining": 40
         },
         {
-          "yao": 5,
+          "yao": 6,
           "change": 2,
           "left": 29,
           "right": 10,
@@ -615,7 +645,7 @@
           "remaining": 36
         },
         {
-          "yao": 5,
+          "yao": 6,
           "change": 3,
           "left": 29,
           "right": 6,
@@ -623,58 +653,26 @@
           "right_rem": 2,
           "removed": 4,
           "remaining": 32
-        },
-        {
-          "yao": 6,
-          "change": 1,
-          "left": 27,
-          "right": 21,
-          "left_rem": 3,
-          "right_rem": 1,
-          "removed": 5,
-          "remaining": 44
-        },
-        {
-          "yao": 6,
-          "change": 2,
-          "left": 30,
-          "right": 13,
-          "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 40
-        },
-        {
-          "yao": 6,
-          "change": 3,
-          "left": 38,
-          "right": 1,
-          "left_rem": 2,
-          "right_rem": 1,
-          "removed": 4,
-          "remaining": 36
         }
       ]
     },
     "hexagram": {
       "original": {
-        "name": "火泽睽",
-        "symbol": "䷥",
-        "meaning": "小事吉。"
+        "name": "坎为水",
+        "symbol": "䷜",
+        "meaning": "习坎，有孚，维心亨，行有尚。"
       },
       "moving_lines": [
-        1,
-        2,
-        6
+        3
       ],
       "changed": {
-        "name": "雷地豫",
-        "symbol": "䷏",
-        "meaning": "利建侯行师。"
+        "name": "水风井",
+        "symbol": "䷯",
+        "meaning": "改邑不改井，无丧无得，往来井井。"
       }
     },
     "oracle": {
-      "decryption": "天机显示「火泽睽」之象，小事吉。……卦气流转，数据共振于链上。",
+      "decryption": "天机显示「坎为水」之象，习坎，有孚，维心亨，行有尚。……卦气流转，数据共振于链上。",
       "market_mapping": "NVDA 当前卦象映射盘面，阴阳交替间暗藏玄机。技术面需结合量能验证趋势方向。",
       "action": "Hold",
       "support_level": "N/A",
